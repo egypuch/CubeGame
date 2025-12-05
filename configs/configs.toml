@@ -1,0 +1,21 @@
+[django]
+debug = true
+allowed_hosts = ["localhost", "127.0.0.1"]
+language_code = "en-us"
+time_zone = "UTC"
+
+[database]
+engine = "django.db.backends.sqlite3"
+name = "db.sqlite3"
+
+[logging]
+level = "INFO"
+file_name = "django.log"
+
+[static]
+url = "/static/"
+root = "staticfiles"
+
+[media]
+url = "/media/"
+root = "media"
